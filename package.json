@@ -1,0 +1,26 @@
+{
+  "name": "cypress-test-project",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "cypress run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mozgovoy021/Cypress.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Mozgovoy021/Cypress/issues"
+  },
+  "homepage": "https://github.com/Mozgovoy021/Cypress#readme",
+  "devDependencies": {
+    "cypress": "^15.21.2"
+  },
+  "private": true
+}
