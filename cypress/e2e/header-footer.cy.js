@@ -1,11 +1,6 @@
 describe('Home page: header and footer elements', () => {
   beforeEach(() => {
-    // Basic auth credentials come from cypress.env.json / CYPRESS_* variables
-    cy.env(['AUTH_USERNAME', 'AUTH_PASSWORD']).then(({ AUTH_USERNAME, AUTH_PASSWORD }) => {
-      cy.visit('/', {
-        auth: { username: AUTH_USERNAME, password: AUTH_PASSWORD },
-      });
-    });
+    cy.visitApp('/');
   });
 
   context('Header', () => {

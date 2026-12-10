@@ -6,6 +6,10 @@ cypress/screenshots/
 cypress/videos/
 cypress/downloads/
 cypress.env.json
+cypress.env.qauto.json
+cypress.env.qauto2.json
+cypress/results/
+mochawesome-report/
 
 # env
 .env
