@@ -5,6 +5,14 @@
   "scripts": {
     "cy:open": "cypress open",
     "cy:run": "cypress run",
+    "cy:open:qauto": "cypress open --config-file cypress.config.qauto.js",
+    "cy:run:qauto": "cypress run --config-file cypress.config.qauto.js",
+    "cy:open:qauto2": "cypress open --config-file cypress.config.qauto2.js",
+    "cy:run:qauto2": "cypress run --config-file cypress.config.qauto2.js",
+    "report:clean": "rm -rf cypress/results mochawesome-report",
+    "report:merge": "mochawesome-merge \"cypress/results/*.json\" -o cypress/results/merged/report.json",
+    "report:generate": "marge cypress/results/merged/report.json -o mochawesome-report",
+    "report": "npm run report:merge && npm run report:generate",
     "test": "cypress run"
   },
   "repository": {
@@ -20,7 +28,10 @@
   },
   "homepage": "https://github.com/Mozgovoy021/Cypress#readme",
   "devDependencies": {
-    "cypress": "^15.21.2"
+    "cypress": "^15.21.2",
+    "mochawesome": "^8.1.1",
+    "mochawesome-merge": "^5.1.1",
+    "mochawesome-report-generator": "^6.3.2"
   },
   "private": true
 }
