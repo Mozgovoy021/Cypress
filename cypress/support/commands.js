@@ -29,3 +29,8 @@ Cypress.Commands.add('removeAllCars', () =>
     body.data.forEach(({ id }) => cy.apiRequest({ method: 'DELETE', url: `/api/cars/${id}` }));
   }),
 );
+
+// Creates an expense through the API, body: { carId, reportedAt, mileage, liters, totalCost }
+Cypress.Commands.add('createExpense', (expense) =>
+  cy.apiRequest({ method: 'POST', url: '/api/expenses', body: expense }),
+);
